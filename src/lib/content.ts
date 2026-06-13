@@ -216,7 +216,7 @@ export const languages = [
 ];
 
 export const activities = [
-  "Tunisia88 Regional Leadership Training — Level 2",
+  "Tunisia88 Regional Leader",
   "Member, IEEE Robotics Club — robotics competitions",
   "Swimming trainer (2023 – present)",
   "Video editing & motion design",
