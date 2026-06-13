@@ -20,9 +20,9 @@ export const identity = {
 // Real numbers from the CV, presented as instrument readouts.
 export const telemetry: { value: string; unit: string; label: string }[] = [
   { value: "18", unit: "/20", label: "Bachelor thesis — Excellent" },
-  { value: "8–12", unit: "FPS", label: "On-device YOLO detection" },
-  { value: ">80", unit: "%", label: "Detection accuracy" },
-  { value: "<1", unit: "s", label: "IoT safety alert latency" },
+  { value: "35", unit: "+", label: "Technical skills" },
+  { value: "20", unit: "+", label: "Projects & builds" },
+  { value: "Soft", unit: "skills", label: "Leadership · teamwork · communication" },
   { value: "3", unit: "+", label: "Engineering internships" },
   { value: "4", unit: "LANG", label: "AR · FR · EN · DE" },
 ];
@@ -31,11 +31,11 @@ export const featured = {
   codename: "PRJ-01 // MIMI",
   title: "Intelligent AI Assistant Robot",
   wakeword: '"Hey Mimi"',
-  org: "BusinessFlows BV — Belgium (Remote Internship)",
-  period: "2025 – 2026",
+  org: "BusinessFlows BV — Belgium (Remote thesis internship)",
+  period: "5-month internship · 2025–2026",
   stack: ["Raspberry Pi 4", "ROS2", "Python", "Gemini 2.5 Flash", "YOLO", "IoT"],
   summary:
-    "An autonomous AI assistant robot built on Raspberry Pi 4, unifying ROS2, computer vision, a conversational agent and IoT into a single on-device system. Final-year engineering project, graded 18/20.",
+    "My final-year thesis: a 5-month engineering internship with BusinessFlows BV, a Belgian company. An autonomous AI assistant robot built on Raspberry Pi 4, unifying ROS2, computer vision, a conversational agent and IoT into a single on-device system — graded 18/20 (Excellent) at university.",
   subsystems: [
     {
       tag: "NAV",
@@ -211,7 +211,7 @@ export const education = [
 export const languages = [
   { name: "Arabic", level: "Native", value: 100 },
   { name: "French", level: "Bilingual", value: 95 },
-  { name: "English", level: "Professional", value: 80 },
+  { name: "English", level: "Fluent", value: 95 },
   { name: "German", level: "A2 → B1", value: 40 },
 ];
 

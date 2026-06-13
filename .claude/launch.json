@@ -4,7 +4,7 @@
     {
       "name": "samir-portfolio",
       "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
-      "runtimeArgs": ["samir-portfolio/node_modules/next/dist/bin/next", "dev", "samir-portfolio", "--port", "3211"],
+      "runtimeArgs": ["node_modules/next/dist/bin/next", "dev", "--port", "3211"],
       "port": 3211
     }
   ]

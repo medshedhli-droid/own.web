@@ -254,7 +254,7 @@ export default function Home() {
 
             {/* schematic panel */}
             <Reveal delay={120} className="order-1 lg:order-2">
-              <div className="frame panel sticky top-28 p-5 sm:p-7">
+              <div className="frame panel p-5 sm:p-7 lg:sticky lg:top-28">
                 <span className="corner tl" />
                 <span className="corner tr" />
                 <span className="corner bl" />
